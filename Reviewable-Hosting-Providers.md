@@ -7,3 +7,14 @@ This is a list of hosting providers you can review
 - MixmlHosting
 - WinterNode
 - AtlasNode
+- LogicServers
+- BisectHosting
+- RamShard
+- MelonCube
+- Hostinger
+- BeastNode 
+- AnvilNode
+- GGServers
+- CubedHost
+- ScalaCube
+- SparkedHost
