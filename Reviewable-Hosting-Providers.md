@@ -1,5 +1,6 @@
 This is a list of hosting providers you can review
 - AnvilNode
+- Aternos
 - AtlasNode
 - BeastNode
 - Birdflop
@@ -11,6 +12,7 @@ This is a list of hosting providers you can review
 - MCHostingPro
 - MCProHosting
 - MelonCube
+- Minehut
 - MixmlHosting
 - Pebblehost
 - RamShard
