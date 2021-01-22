@@ -15,6 +15,7 @@ This is a list of hosting providers you can review
 - RamShard
 - ScalaCube
 - Shockbyte
+- Skynode 
 - SparkedHost
 - TitanNodes
 - WinterNode
