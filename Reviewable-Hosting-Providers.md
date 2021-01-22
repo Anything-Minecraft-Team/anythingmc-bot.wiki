@@ -8,6 +8,7 @@ This is a list of hosting providers you can review
 - GGServers
 - Hostinger
 - LogicServers
+- MCHostingPro
 - MCProHosting
 - MelonCube
 - MixmlHosting
