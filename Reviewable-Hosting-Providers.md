@@ -6,6 +6,7 @@ This is a list of hosting providers you can review
 - Birdflop
 - BisectHosting
 - CubedHost
+- DedicatedMc 
 - GGServers
 - Hostinger
 - LogicServers
