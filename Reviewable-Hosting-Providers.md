@@ -7,6 +7,7 @@ This is a list of hosting providers you can review
 - BisectHosting
 - CubedHost
 - DedicatedMc 
+- ElixirNode
 - GGServers
 - Hostinger
 - LogicServers
