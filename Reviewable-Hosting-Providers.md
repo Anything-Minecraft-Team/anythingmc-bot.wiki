@@ -8,7 +8,9 @@ This is a list of hosting providers you can review
 - CubedHost
 - DedicatedMc 
 - ElixirNode
+- EnviroMc
 - GGServers
+- Heimsnet
 - Hostinger
 - LogicServers
 - MCHostingPro
@@ -16,8 +18,11 @@ This is a list of hosting providers you can review
 - MelonCube
 - Minehut
 - MixmlHosting
+- Nitrado
 - Pebblehost
 - RamShard
+- RetroNode
+- ReviveNode
 - ScalaCube
 - Shockbyte
 - Skynode 
