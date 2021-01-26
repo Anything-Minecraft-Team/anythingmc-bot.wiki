@@ -20,6 +20,7 @@ This is a list of hosting providers you can review
 - MixmlHosting
 - Nitrado
 - Pebblehost
+- MajestyNodes
 - RamShard
 - RetroNode
 - ReviveNode
