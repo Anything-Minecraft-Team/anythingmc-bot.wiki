@@ -5,6 +5,7 @@ This is a list of hosting providers you can review
 - BeastNode
 - Birdflop
 - BisectHosting
+- Bloom.Host
 - CubedHost
 - DedicatedMc 
 - ElixirNode
