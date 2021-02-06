@@ -10,6 +10,7 @@ This is a list of hosting providers you can review
 - DedicatedMc 
 - ElixirNode
 - EnviroMc
+- ForestRacks
 - GGServers
 - Heimsnet
 - Hostinger
