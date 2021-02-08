@@ -6,6 +6,7 @@ This is a list of hosting providers you can review
 - Birdflop
 - BisectHosting
 - Bloom.Host
+- Byteania
 - CubedHost
 - DedicatedMc 
 - ElixirNode
