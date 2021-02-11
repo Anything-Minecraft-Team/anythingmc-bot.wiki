@@ -1,5 +1,6 @@
 This is a list of hosting providers you can review
 - AnvilNode
+- ApexHosting
 - Aternos
 - AtlasNode
 - BeastNode
