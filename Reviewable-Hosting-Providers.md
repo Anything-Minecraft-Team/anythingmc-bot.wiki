@@ -16,6 +16,7 @@ This is a list of hosting providers you can review
 - GGServers
 - Heimsnet
 - Hostinger
+- HumbleServers
 - LogicServers
 - MCHostingPro
 - MCProHosting
